@@ -1,7 +1,7 @@
 ---
 title: The Ringwood Golf Club
 description: Member-focused Golf Club
-ranking: 2
+ranking: 0.6
 hero: /assets/images/Ringwood-Golf-Club-Page-Header.png
 desktop: /assets/images/Ringwood-Golf-Club.png
 mobile: /assets/images/Committee-–-Home-of-Ringwood-Golf-Club-Mobile.png

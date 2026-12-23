@@ -1,0 +1,187 @@
+---
+import Layout from "../layouts/GCLayout.astro";
+import { Image } from "astro:assets";
+import gccard1 from "/assets/images/Ringwood-Golf-Club.jpg";
+import gccard2 from "/assets/images/Royal-Park-Ladies-Golf-Club.jpg";
+import gccard3 from "/assets/images/Corryong-Golf-Club.jpg";
+import martputt from "/assets/images/MSPutting.jpg";
+const pageTitle = "Golf & Sports Clubs";
+---
+
+<Layout>
+  <div class="container">
+    <div class="main">
+      <article>
+        <p>
+          Volunteer committees shouldn’t have to pay agency prices just to give
+          visiting golfers clear green fees and working contact details on their
+          phones. Whether your club needs a full-function WordPress site or a
+          lightweight Astro site with affordable support and hosting fees, I
+          keep things simple, fast, and built to survive the next handover of
+          club Secretary. Here are a few clubs already using this approach:
+        </p>
+        <div class="container grid">
+          <article class="gc">
+            <a href="/portfolio/ringwood-golf-club/">
+              <Image src={gccard1} alt="Ringwood Golf Club" />
+            </a>
+            <div>
+              <h5>Ringwood Golf Club</h5>
+            </div>
+            <div>
+              <p>
+                <b>Club Type:</b> Metro <br /> <b>Platform:</b> WordPress <br />
+                <b>Key Focus:</b> Service to members
+              </p>
+            </div>
+          </article>
+          <article class="gc">
+            <a href="/portfolio/royal-park-ladies-golf-club/">
+              <Image src={gccard2} alt="Royal Park Ladies Golf Club" />
+            </a>
+            <div>
+              <h5>Royal Park Ladies Golf Club</h5>
+            </div>
+            <div>
+              <p>
+                <b>Club Type:</b> Metro <br /> <b>Platform:</b> Astro <br />
+                <b>Key Focus:</b> Service to members, attract new members
+              </p>
+            </div>
+          </article>
+          <article class="gc">
+            <a href="/portfolio/corryong-golf-club/">
+              <Image src={gccard3} alt="Corryong Golf Club" />
+            </a>
+            <div>
+              <h5>Corryong Golf Club</h5>
+            </div>
+            <div>
+              <p>
+                <b>Club Type:</b> Country <br /> <b>Platform:</b> WordPress{" "}
+                <br />
+                <b>Key Focus:</b> Service to members, attract new members
+              </p>
+            </div>
+          </article>
+        </div>
+        <article>
+          <h3>4 Common Friction Points on Small Club Sites</h3>
+          <ul>
+            <li>
+              Green fees, cart hire, and phone numbers buried 3+ clicks deep on
+              mobile phones.
+            </li>
+            <li>
+              Not Secure (missing SSL) browser warnings and outdated
+              syllabuses/fixtures.
+            </li>
+            <li>
+              Clunky themes that break or stall whenever a volunteer Secretary
+              changes.
+            </li>
+            <li>
+              Overpaying for slow legacy hosting and unused agency retainers.
+            </li>
+          </ul>
+        </article>
+        <article>
+          <h3>About Martin</h3>
+          <div class="aboutgrid">
+            <div class="martputt">
+              <Image src={martputt} alt="Martin putting" />
+            </div>
+            <div class="martbio">
+              <ul>
+                <li>
+                  Over 10 years building websites for clubs and regional
+                  businesses.
+                </li>
+                <li>
+                  Active club golfer and{" "}
+                  <b>
+                    current Captain of the North Eastern District Veteran
+                    Golfers Association (NEDVGA)
+                  </b>
+                  —with firsthand experience of how volunteer committees,
+                  Pennant/Vets events, and green-fee visitors actually work.
+                </li>
+                <li>
+                  Former{" "}
+                  <b>
+                    CEO of a Gallup International marketing research company
+                  </b>
+                  , bringing evidence-based thinking to visitor usability and
+                  member retention.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </article>
+    </div>
+  </div>
+
+  <style lang="scss">
+    .intro {
+      text-align: center;
+      & a {
+        margin: 0.5em;
+      }
+    }
+    .gc {
+      text-align: center;
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 3;
+      // background-color: #f8fafc;
+      // border: 1px solid var(--pico-card-border-color);
+      // box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+      // & img {
+      //   height: 154px;
+      // }
+      & p {
+        text-align: left;
+      }
+      > a {
+        align-self: center;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        // background-color: #ffffff;
+        padding: 0.75rem;
+        // border-radius: var(--pico-border-radius);
+      }
+    }
+    .aboutgrid {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      grid-gap: 1em;
+    }
+    .martputt {
+      // display: grid;
+      // justify-content: left;
+      grid-template-columns: span 1;
+    }
+    .martbio {
+      // display: grid;
+      // justify-content: left;
+      grid-template-columns: span 3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :global(:root:not([data-theme="light"])) .fp {
+        background-color: #262e42;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    :global([data-theme="dark"]) .fp {
+      background-color: #262e42;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .grid {
+      grid-template-rows: repeat(3, auto);
+    }
+  </style>
+</Layout>

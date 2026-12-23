@@ -1,7 +1,7 @@
 ---
 title: Mansfield Golf Club
 description: Beautiful High Country Golf Course
-ranking: 8
+ranking: 0.8
 hero: /assets/images/mansfieldgolfclub_header.png
 desktop: /assets/images/mansfieldgolfclub_desktop.png
 mobile: /assets/images/mansfieldgolfclub_mobile.png

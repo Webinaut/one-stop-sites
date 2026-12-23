@@ -4,9 +4,17 @@ const year = new Date();
 
 <div class="container-fluid">
   <footer>
-    &copy; One Stop Sites 2017 - <span id="footer-year"
-      >{year.getFullYear()}</span
-    >
+    &copy; One Stop Sites 2017 -{" "}
+    <span id="footer-year">
+      {year.getFullYear()} ·
+      <a
+        href="https://mart-i-n.com.au"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Operated by Martin Slack (Mart.I.N)
+      </a>
+    </span>
   </footer>
 </div>
 <style>
@@ -27,5 +35,8 @@ const year = new Date();
     text-align: center;
     /* Makes the font smaller */
     font-size: 0.9rem;
+    &:hover a {
+      color: var(--pico-primary-inverse-hover);
+    }
   }
 </style>

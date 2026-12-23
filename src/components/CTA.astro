@@ -1,13 +1,27 @@
 ---
-
 ---
 
 <div class="cta-wrap">
   <!-- <h2>Design, Develop, Launch and Manage</h2> -->
   <div class="cta">
-    <h3>Supporting Your Online Success</h3>
-    <h4>All your website needs in one place.</h4>
-    <a href="/contact/" role="button">Get A Quote</a>
+    <h3 class="heading">
+      Fast, Affordable Websites—Built Without Agency Bloat.
+    </h3>
+    <h5 class="sub-heading">
+      Practical WordPress and modern Astro sites for Australian small
+      businesses, community groups, and golf clubs. Built for mobile speed, easy
+      updates, and low ongoing costs.
+    </h5>
+    <a href="/contact/" role="button">
+      Request a Free Site Review
+    </a>
+    <a href="/golf-clubs/" role="button">
+      Golf & Sporting Clubs →
+    </a>
+    <p class="trusted">
+      Trusted by regional & metro clubs and businesses including Royal Park Golf
+      Club, Ringwood Golf Club, Royal Park Ladies, and Corryong Golf Club.
+    </p>
   </div>
   <!-- create svg inline with clipPath and animation -->
   <!-- do not hide SVG with display: none; it will disable anim/clipping -->
@@ -29,7 +43,8 @@
             calcMode="spline"
             keyTimes="0; 1"
             keySplines="0.5,0,0.5,1"
-            values="0;1"></animate>
+            values="0;1"
+          ></animate>
         </rect>
       </clipPath>
       <!-- indefinite example -->
@@ -68,9 +83,13 @@
 </div>
 <style>
   .cta-wrap {
-    width: 80%;
+    width: 90%;
     text-align: center;
     margin: 0 auto;
+    & a {
+      margin: 0.5em;
+      display: inline-block;
+    }
   }
   .cta {
     position: sticky;
@@ -92,9 +111,30 @@
     opacity: 0.75;
     clip-path: url(#clip); /* applying clip animation */
   }
+  .trusted {
+    font-size: 0.8rem;
+    margin-top: 2em;
+    display: none;
+  }
+  h3.heading {
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+  }
+  h5.sub-heading {
+    display: none;
+  }
   @media screen and (min-width: 769px) {
     .cta-wrap {
-      margin-top: 100px;
+      margin-top: 20px;
+    }
+  }
+  @media screen and (min-width: 950px) {
+    .trusted,
+    h5.sub-heading {
+      display: flex;
+    }
+    h5.sub-heading {
+      font-size: 1.2rem;
     }
   }
 </style>

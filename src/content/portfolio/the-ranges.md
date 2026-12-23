@@ -1,7 +1,7 @@
 ---
 title: The Ranges
 description: Events, Functions, Restaurant and Bar Venue
-ranking: 1
+ranking: 1.5
 hero: /assets/images/rangesmansfieldheader.png
 desktop: /assets/images/rangesmansfield.com_.au_events_.png
 mobile: /assets/images/rangesmansfield.com_.au_mobile.png

@@ -6,6 +6,16 @@ const pageTitle = "About Me";
 ---
 
 <Layout pageTitle={pageTitle}>
+  <h5 class="sub-heading">
+    One Stop Sites is operated by Martin Slack (
+    {
+      <a href="https://mart-i-n.com.au" target="_blank">
+        mart-i-n.com.au →
+      </a>
+    }
+    ).
+  </h5>
+
   <article>
     <div class="ms-history">
       <Image src={msImage} alt="Martin Slack" />
@@ -84,6 +94,11 @@ const pageTitle = "About Me";
   }
   .ms-history {
     display: flow-root;
+  }
+  h5.sub-heading {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 2em;
   }
   img {
     max-width: 40%;

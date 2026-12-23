@@ -1,29 +1,37 @@
-<div class="logo">
-  <a href="/">
-    <h1 class="siteTitle">One Stop Sites</h1>
-    <h3 class="sitetagLine">WEB DEVELOPMENT</h3>
-  </a>
+<div class="logo-container">
+  <div class="title">
+    <a href="/">
+      <h1 class="title">One Stop Sites</h1>
+    </a>
+  </div>
+  <div class="tagline">
+    <a href="https://mart-i-n.com.au" target="_blank" rel="noopener noreferrer">
+      <h3 class="tagline">Operated by Martin Slack (Mart.I.N)</h3>
+    </a>
+  </div>
 </div>
 <style lang="scss">
-  .logo a {
+  .logo-container a {
     text-align: center;
     display: block;
     text-decoration: none;
-    & .siteTitle {
+    & .title {
       font-size: 1.9rem;
       font-weight: 400;
       color: var(--pico-primary);
       margin: 0;
     }
-    & .sitetagLine {
+    & .tagline {
       font-size: 1rem;
       font-weight: 300;
       color: var(--pico-primary-inverse);
       margin: 0;
     }
-    &:hover .siteTitle,
-    &:hover .sitetagLine {
+    &:hover .title {
       color: var(--pico-primary-hover);
+    }
+    &:hover .tagline {
+      color: var(--pico-primary-inverse-hover);
     }
   }
 </style>
